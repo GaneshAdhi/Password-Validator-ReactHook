@@ -1,5 +1,7 @@
 In this project, let's build a **Password Validator** by applying the concepts we have learned till now.
 
+Live Preview: https://rampassvalidrt.ccbp.tech/
+
 ### Refer to the image below:
 
 <br/>
